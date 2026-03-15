@@ -1,0 +1,1 @@
+String query = "SELECT * FROM usuarios WHERE email = '" + email + "'";
